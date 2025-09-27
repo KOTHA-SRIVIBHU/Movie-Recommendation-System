@@ -76,3 +76,4 @@ You need Python 3.x installed on your system.
 - **Data Processing**: Pandas, NumPy, scikit-learn
 - **Algorithm**: Content-Based Filtering, Cosine Similarity
 - **Frontend**: HTML5, Tailwind CSS (CDN)
+- **Testing**: Selenium
